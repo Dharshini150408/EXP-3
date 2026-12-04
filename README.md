@@ -1,6 +1,6 @@
 # EXP-3			
 ## STAIR CASE WIRING                     
-[Click here to check github submission](https://github.com/isravel-eng/EXP-3.git)
+[Click here to check github submission](https://github.com/Dharshini150408/EXP-3)
 ## NAME:DHARSHINI V
 ## REG NO:212225100010
 
