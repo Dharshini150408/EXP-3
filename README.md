@@ -1,7 +1,9 @@
 # EXP-3			
 ## STAIR CASE WIRING                     
 [Click here to check github submission](https://github.com/isravel-eng/EXP-3.git)
- 
+## NAME:DHARSHINI V
+## REG NO:212225100010
+
 ## AIM
  To control the status of the given lamp by using two–way switches. 
  
